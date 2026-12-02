@@ -1,0 +1,2 @@
+# Keep Windows batch files byte-for-byte (CRLF) so raw downloads run correctly
+*.bat -text
